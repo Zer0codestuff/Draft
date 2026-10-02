@@ -1,0 +1,11 @@
+.build/
+dist/
+.runtime/
+.DS_Store
+*.xcuserstate
+.swiftpm/
+.env
+.env.*
+*.gguf
+*.dmg
+*.dSYM/
